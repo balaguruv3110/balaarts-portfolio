@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b11">
+  <meta name="description" content="Bala Arts — original art, sketches, and creative work by Balaguru.">
+  <title>Bala Arts — Art beyond the ordinary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="Bala Arts home"><span class="mark">B</span><span>BALA<span class="blue">ARTS</span></span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="admin-trigger" id="admin-open" type="button">Admin <span aria-hidden="true">↗</span></button>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> INDEPENDENT ARTIST <span class="eyebrow-line"></span> INDIA</p>
+        <h1>Art that<br>leaves a <span class="outline-text">mark.</span></h1>
+        <p class="hero-intro">I'm Balaguru — an artist drawn to expressive lines, bold ideas, and the details that make a piece feel alive.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span>↘</span></a><a class="text-link" href="#about">A little about me <span>↗</span></a></div>
+        <div class="hero-foot"><span>ART IS A WAY OF SEEING</span><span>01 — 05</span></div>
+      </div>
+      <div class="hero-art" aria-label="Artist portrait area">
+        <div class="art-frame"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="portrait-placeholder"><span class="portrait-initials">BA</span><span class="portrait-caption">YOUR PORTRAIT<br>GOES HERE</span></div><div class="frame-label">FIG. 001 <span>THE ARTIST</span></div></div>
+        <div class="side-note">DRAWN<br>TO MAKE<br>THINGS <span>MATTER.</span></div>
+        <div class="hero-stamp">B<br><span>A</span></div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="about section-wrap section-pad" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / THE STORY</p><h2>Every line has<br>a <span class="blue">beginning.</span></h2></div>
+      <div class="about-copy"><p id="bio-text">I’m Balaguru, the artist behind Bala Arts. I love turning ideas and observations into art, one careful line at a time. This space is where I share what I make and what inspires me.</p><div class="about-signature">Balaguru <span>— ARTIST, BALA ARTS</span></div></div>
+      <div class="about-index">BA<span>®</span></div>
+    </section>
+
+    <section class="skills section-wrap section-pad" id="skills">
+      <div class="section-heading"><p class="eyebrow">02 / THE TOOLKIT</p><h2>What I bring<br>to the <span class="blue">canvas.</span></h2></div>
+      <div class="skills-content"><p class="section-note">A few things I enjoy making and learning. This list can be updated from the admin panel.</p><div class="skill-list" id="skill-list"><span>Sketching</span><span>Illustration</span><span>Creative thinking</span></div></div>
+    </section>
+
+    <section class="projects section-wrap section-pad" id="projects">
+      <div class="projects-head"><div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Made with<br><span class="blue">intention.</span></h2></div><p class="section-note">A growing collection of sketches, experiments, and finished pieces.</p></div>
+      <div class="art-grid" id="art-grid" aria-live="polite"><div class="empty-art"><span class="empty-symbol">✳</span><p>Your artwork gallery<br>will appear here.</p><span>NEW WORK COMING SOON</span></div></div>
+      <div class="gallery-foot"><span id="art-count">0 WORKS</span><span>MADE BY HAND · SHARED WITH HEART</span></div>
+    </section>
+
+    <section class="contact section-wrap section-pad" id="contact">
+      <p class="eyebrow">04 / SAY HELLO</p><h2>Have an idea?<br>Let's <span class="blue">make it real.</span></h2>
+      <p class="contact-copy">For commissions, collaborations, or just to talk about art.</p><a class="button button-primary" id="contact-link" href="#contact">Contact details coming soon <span>↗</span></a>
+      <div class="contact-orbit" aria-hidden="true">LET'S<br>CREATE</div>
+    </section>
+  </main>
+
+  <footer class="footer section-wrap"><a class="wordmark" href="#home"><span class="mark">B</span><span>BALA<span class="blue">ARTS</span></span></a><span>© <span id="year"></span> BALA ARTS · MADE WITH CURIOSITY</span><a href="#home">BACK TO TOP ↑</a></footer>
+
+  <dialog class="admin-dialog" id="admin-dialog" aria-labelledby="admin-title">
+    <button class="dialog-close" id="admin-close" type="button" aria-label="Close admin panel">×</button>
+    <div id="login-view"><p class="eyebrow">PRIVATE AREA</p><h2 id="admin-title">Artist <span class="blue">sign in.</span></h2><p class="admin-hint">Only the site owner can manage this portfolio.</p>
+      <form id="login-form" class="admin-form"><label>Email<input id="login-email" type="email" autocomplete="username" required></label><label>Password<input id="login-password" type="password" autocomplete="current-password" required></label><button class="button button-primary" type="submit">Sign in <span>→</span></button></form><p class="form-status" id="login-status" role="status">Admin sign-in needs Firebase setup.</p>
+    </div>
+    <div id="editor-view" hidden><p class="eyebrow">BALA ARTS / EDITOR</p><h2>Make it <span class="blue">yours.</span></h2><p class="admin-hint" id="signed-in-as"></p>
+      <form id="content-form" class="admin-form"><label>About / bio<textarea id="bio-input" rows="4" maxlength="1200"></textarea></label><label>Skills <span class="field-note">Separate each skill with a comma</span><input id="skills-input" type="text" maxlength="400"></label><button class="button button-primary" type="submit">Save changes <span>→</span></button></form>
+      <div class="upload-box"><h3>Add artwork</h3><label>Title<input id="art-title" type="text" maxlength="80" placeholder="e.g. Quiet Study"></label><label>Image<input id="art-file" type="file" accept="image/*"></label><button class="button button-secondary" id="upload-art" type="button">Upload artwork <span>↑</span></button></div>
+      <div class="upload-box"><h3>Profile image</h3><label>Choose portrait<input id="profile-file" type="file" accept="image/*"></label><button class="button button-secondary" id="upload-profile" type="button">Update portrait <span>↑</span></button></div>
+      <p class="form-status" id="editor-status" role="status"></p><button class="text-link signout" id="sign-out" type="button">Sign out ↗</button>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
